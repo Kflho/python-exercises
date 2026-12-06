@@ -1,11 +1,11 @@
 # Python 练习
 
-纯代码仓库，本目录就是代码根（相当于 `src/`）。**只放 Python 语言练习**，和线性系统无关。
+纯代码仓库（GitHub: `Kflho/python-exercises`），本目录就是代码根（相当于 `src/`）。**只放 Python 语言练习**，和线性系统无关。
 
 | 路径 | 是什么 |
 |---|---|
-| `exercises/ex_01/` | 第 1 批练习（`py_01_*.py`，跟着教程走） |
-| `exercises/ex_02/` | 下一批练习（`.gitkeep` 占位，空目录进不了 git） |
+| `ex_01/` | 第 1 批练习（`py_01_*.py`，跟着教程走） |
+| `ex_02/` | 下一批练习（`.gitkeep` 占位，空目录进不了 git） |
 | `.venv/` | 练习环境，只用标准库；不想建就直接用系统 Python |
 
 练习脚本不 import 任何第三方包，环境干净到可以不建。
@@ -28,5 +28,5 @@ D:\data\local\study\postgraduate\lessons\linear_system\projects
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe exercises\ex_01\py_01_1.py
+.\.venv\Scripts\python.exe ex_01\py_01_1.py
 ```
