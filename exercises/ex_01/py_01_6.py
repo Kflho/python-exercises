@@ -44,3 +44,17 @@ print(name)
 print(name.capitalize)
 print(name.lower())
 print(name.upper())
+
+list = ["k", "f", "l", "h", "o"]
+print(list, type(list))
+sb = input("input sb")
+if sb in list:
+        print(f"sb {name} sb")
+else:
+    print("not in kflho")
+    list.append(sb)
+print(list)
+[print (i*5) for i in list if i == "k"]
+new_list = []
+[new_list.append(i) for i in name]
+print(new_list)
